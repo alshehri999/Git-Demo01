@@ -1,1 +1,3 @@
-﻿hello gitfirst line second line 
+hello git
+first line
+second line
