@@ -8,3 +8,6 @@ this is 2nd line
 
 
 6th line added from local repo
+
+
+7th line added from local repo from Myproject file
